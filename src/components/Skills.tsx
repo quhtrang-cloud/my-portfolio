@@ -1,27 +1,77 @@
+
 import { useEffect, useId, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import SkillsTagline from './SkillsTagline'
+
 import {
-  FaWordpress, FaCircleInfo, FaCircleCheck, FaReact, FaHtml5, FaCss3Alt,
-  FaNodeJs, FaGitAlt, FaFigma, FaCode, FaPenRuler,
-  FaTableColumns, FaUsers, FaImage, FaBootstrap,
-  FaDatabase, FaFlask, FaPalette, FaLaptopCode, FaUniversalAccess,
-  FaRoute, FaLock, FaSitemap, FaUserGroup, FaClipboardCheck,
-  FaGlobe, FaMapLocationDot, FaCloud, FaGears,
+  FaWordpress,
+  FaCircleInfo,
+  FaCircleCheck,
+  FaReact,
+  FaHtml5,
+  FaCss3Alt,
+  FaNodeJs,
+  FaGitAlt,
+  FaFigma,
+  FaCode,
+  FaPenRuler,
+  FaTableColumns,
+  FaUsers,
+  FaImage,
+  FaBootstrap,
+  FaDatabase,
+  FaFlask,
+  FaPalette,
+  FaLaptopCode,
+  FaUniversalAccess,
+  FaRoute,
+  FaLock,
+  FaSitemap,
+  FaUserGroup,
+  FaClipboardCheck,
+  FaGlobe,
+  FaMapLocationDot,
+  FaCloud,
+  FaGears,
 } from 'react-icons/fa6'
+
 import {
-  SiJavascript, SiTypescript, SiExpress, SiPostgresql,
-  SiVercel, SiJest, SiVite,
+  SiJavascript,
+  SiTypescript,
+  SiExpress,
+  SiPostgresql,
+  SiVercel,
+  SiJest,
+  SiVite,
+  SiVitest,
 } from 'react-icons/si'
 
-type Skill = { name: string; icon: ReactNode }
-type SkillGroup = { number: string; title: string; context: string; skills: Skill[] }
-type SkillInfoProps = { title: string; children: ReactNode }
+type Skill = {
+  name: string
+  icon: ReactNode
+}
+
+type SkillGroup = {
+  number: string
+  title: string
+  context: string
+  skills: Skill[]
+}
+
+type SkillInfoProps = {
+  title: string
+  children: ReactNode
+}
 
 const skillGroups: SkillGroup[] = [
   {
-    number: '01', title: 'Front-End',
-    context: 'I build responsive interfaces with React, JavaScript and TypeScript. My IP Address Tracker combines interactive maps with API-driven results. Rowmora provides spreadsheet uploads, column mapping and record comparison. I also consider keyboard navigation and visible focus states.',
+    number: '01',
+    title: 'Front-End',
+    context:
+      'I build responsive interfaces using React, TypeScript and JavaScript. ' +
+      'My projects include this portfolio, an IP address lookup tool with interactive maps, ' +
+      'and a spreadsheet comparison application. ' +
+      'I focus on clear layouts, API integration and accessible interactions.',
     skills: [
       { name: 'React', icon: <FaReact /> },
       { name: 'React Router', icon: <FaRoute /> },
@@ -36,8 +86,13 @@ const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    number: '02', title: 'Back-End & Database',
-    context: 'I used Node.js, Express and PostgreSQL to build database-driven applications, including healthcare booking and furniture projects. My work covers authentication, role-based access and relational data operations. I also implemented a Vercel Function to protect the API key used by IP Address Tracker.',
+    number: '02',
+    title: 'Back-End & Database',
+    context:
+      'I developed a healthcare appointment booking system using Node.js, ' +
+      'Express and PostgreSQL, including authentication, scheduling and role-based access. ' +
+      'I also worked on database design, SQL and application integration ' +
+      'for a team-based furniture management project.',
     skills: [
       { name: 'Node.js', icon: <FaNodeJs /> },
       { name: 'Express.js', icon: <SiExpress /> },
@@ -50,8 +105,14 @@ const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    number: '03', title: 'Design & UX',
-    context: 'I use user research, wireframes, prototypes and heuristic evaluation to inform design decisions. In Rowmora, I focus on making file uploads, column mapping and comparison results easy to follow. My internship also involved improving web layouts and creating digital campaign assets.',
+    number: '03',
+    title: 'Design & UX',
+    context:
+      'I use user research, wireframes and prototypes to guide interface design. ' +
+      'For my healthcare booking project, I considered usability and accessibility ' +
+      'when designing patient journeys. ' +
+      'I also apply visual design principles to my portfolio and have experience ' +
+      'creating web layouts and digital assets during an internship.',
     skills: [
       { name: 'Figma', icon: <FaFigma /> },
       { name: 'Adobe Photoshop', icon: <FaImage /> },
@@ -66,22 +127,32 @@ const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    number: '04', title: 'Tools & Workflow',
-    context: 'I use Git, GitHub, Vite and Vercel for development and deployment. My testing work includes Jest, Supertest, Playwright and manual cross-browser checks, with GitHub Actions running automated tests. Rowmora has also given me experience with CSV/XLSX processing and data reconciliation.',
+    number: '04',
+    title: 'Tools & Workflow',
+    context:
+      'I use Git and GitHub to manage development work and Vercel to deploy web projects. ' +
+      'I tested healthcare booking APIs with Jest and Supertest, ' +
+      'used Playwright for cross-browser testing of my IP address lookup tool, ' +
+      'and Vitest for spreadsheet comparison logic. ' +
+      'I also use GitHub Actions to run automated tests.',
     skills: [
       { name: 'Git', icon: <FaGitAlt /> },
       { name: 'GitHub Actions', icon: <FaGears /> },
+      { name: 'Vite', icon: <SiVite /> },
+      { name: 'Vercel', icon: <SiVercel /> },
+
       { name: 'Jest', icon: <SiJest /> },
+      { name: 'Vitest', icon: <SiVitest /> },
       { name: 'Supertest', icon: <FaFlask /> },
       { name: 'Playwright', icon: <FaCircleCheck /> },
       { name: 'Manual Testing', icon: <FaClipboardCheck /> },
+
       { name: 'Cross-Browser Testing', icon: <FaGlobe /> },
+      { name: 'Agile / Scrum', icon: <FaUsers /> },
+      { name: 'WordPress', icon: <FaWordpress /> },
+
       { name: 'CSV/XLSX Processing', icon: <FaTableColumns /> },
       { name: 'Data Reconciliation', icon: <FaDatabase /> },
-      { name: 'Vite', icon: <SiVite /> },
-      { name: 'Vercel', icon: <SiVercel /> },
-      { name: 'WordPress', icon: <FaWordpress /> },
-      { name: 'Agile / Scrum', icon: <FaUsers /> },
     ],
   },
 ]
@@ -93,14 +164,25 @@ function SkillInfo({ title, children }: SkillInfoProps) {
 
   useEffect(() => {
     if (!open) return
+
     const dismiss = (event: PointerEvent) => {
-      if (event.target instanceof Node && !ref.current?.contains(event.target)) setOpen(false)
+      if (
+        event.target instanceof Node &&
+        !ref.current?.contains(event.target)
+      ) {
+        setOpen(false)
+      }
     }
+
     const escape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setOpen(false)
+      if (event.key === 'Escape') {
+        setOpen(false)
+      }
     }
+
     document.addEventListener('pointerdown', dismiss)
     document.addEventListener('keydown', escape)
+
     return () => {
       document.removeEventListener('pointerdown', dismiss)
       document.removeEventListener('keydown', escape)
@@ -111,12 +193,20 @@ function SkillInfo({ title, children }: SkillInfoProps) {
     <div
       className="skill-info"
       ref={ref}
-      onPointerEnter={(event) => { if (event.pointerType === 'mouse') setOpen(true) }}
+      onPointerEnter={(event) => {
+        if (event.pointerType === 'mouse') {
+          setOpen(true)
+        }
+      }}
       onPointerLeave={() => {
-        if (!ref.current?.contains(document.activeElement)) setOpen(false)
+        if (!ref.current?.contains(document.activeElement)) {
+          setOpen(false)
+        }
       }}
       onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false)
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          setOpen(false)
+        }
       }}
     >
       <button
@@ -125,14 +215,16 @@ function SkillInfo({ title, children }: SkillInfoProps) {
         aria-label={`How I use ${title} skills`}
         aria-expanded={open}
         aria-controls={id}
-        onFocus={(event) => {
-          if (event.currentTarget.matches(':focus-visible')) setOpen(true)
-        }}
         onClick={() => setOpen((previous) => !previous)}
       >
         <FaCircleInfo aria-hidden="true" />
       </button>
-      <div id={id} className="skill-info-tooltip" hidden={!open}>
+
+      <div
+        id={id}
+        className="skill-info-tooltip"
+        hidden={!open}
+      >
         <strong>In practice</strong>
         <p>{children}</p>
       </div>
@@ -142,24 +234,55 @@ function SkillInfo({ title, children }: SkillInfoProps) {
 
 function Skills() {
   return (
-    <section className="skills section-container section-divider" id="skills" aria-labelledby="skills-title">
+    <section
+      className="skills section-container section-divider"
+      id="skills"
+      aria-labelledby="skills-title"
+    >
       <div className="section-heading">
         <p className="section-label">Skills</p>
-        <h2 id="skills-title">Technologies and tools I work with.</h2>
+
+        <h2 id="skills-title">
+          Technologies and tools I work with.
+        </h2>
+
         <SkillsTagline />
       </div>
+
       <div className="skills-grid">
         {skillGroups.map((group) => (
-          <article className="skill-card" key={group.number}>
+          <article
+            className="skill-card"
+            key={group.number}
+          >
             <div className="skill-card-heading">
-              <span className="skill-number" aria-hidden="true">{group.number}</span>
+              <span
+                className="skill-number"
+                aria-hidden="true"
+              >
+                {group.number}
+              </span>
+
               <h3>{group.title}</h3>
-              <SkillInfo title={group.title}>{group.context}</SkillInfo>
+
+              <SkillInfo title={group.title}>
+                {group.context}
+              </SkillInfo>
             </div>
+
             <div className="skill-list">
               {group.skills.map((skill) => (
-                <div className="skill-item" key={skill.name}>
-                  <span className="skill-icon" aria-hidden="true">{skill.icon}</span>
+                <div
+                  className="skill-item"
+                  key={skill.name}
+                >
+                  <span
+                    className="skill-icon"
+                    aria-hidden="true"
+                  >
+                    {skill.icon}
+                  </span>
+
                   <span>{skill.name}</span>
                 </div>
               ))}

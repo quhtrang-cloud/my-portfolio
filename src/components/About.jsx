@@ -1,3 +1,4 @@
+
 import { Link } from 'react-router-dom'
 import {
   FaArrowRight,
@@ -21,55 +22,72 @@ function About() {
       <div className="about-personal-layout">
         <div className="about-personal-story">
           <p>
-            I’m a graduate web developer who enjoys turning ideas into clear,
-            easy-to-use interfaces. I work mainly with React, JavaScript and
-            TypeScript. My project experience includes full-stack development,
-            UX design and software testing.
+            I'm a web developer who enjoys turning complex ideas
+            into clear, intuitive digital experiences. I work
+            mainly with React, JavaScript and TypeScript, with
+            a focus on building responsive interfaces that are
+            easy to use and thoughtfully designed.
           </p>
+
           <p>
-            Before moving into tech, I spent four years supporting a healthcare
-            programme in Vietnam. This experience strengthened my organisation
-            and stakeholder communication skills. I bring the same careful
-            planning and collaborative approach to my development projects.
+            My work spans front-end development, full-stack
+            applications and software testing. Before focusing
+            on web development, I spent four years in healthcare
+            programme planning, where I developed a practical
+            approach to problem-solving, attention to detail
+            and working with different stakeholders. Those
+            experiences continue to shape how I approach
+            software development today.
           </p>
+
           <p className="about-personal-note">
-            Away from my laptop, I enjoy exploring new places and learning
-            about their history.
+            Away from my laptop, I enjoy exploring new places
+            and discovering the history behind them.
           </p>
+
           <a className="about-personal-cta" href="#projects">
-            Explore my projects <FaArrowRight aria-hidden="true" />
+            Explore my projects
+            <FaArrowRight aria-hidden="true" />
           </a>
         </div>
 
         <aside
           className="about-personal-facts"
-          aria-label="Education, project testing and previous experience"
+          aria-label="Education, testing and professional experience"
         >
           <article className="about-personal-fact">
             <FaGraduationCap aria-hidden="true" />
             <div>
               <h3>MSc with Distinction</h3>
-              <p>Information Systems · University of Portsmouth</p>
+              <p>
+                Information Systems · University of Portsmouth
+              </p>
             </div>
           </article>
+
           <article className="about-personal-fact">
             <FaFlask aria-hidden="true" />
             <div>
-              <h3>Project testing experience</h3>
+              <h3>Software testing experience</h3>
               <p>
-                Manual workflow checks and automated tests using Jest,
-                Supertest and Playwright.
+                Functional, API and cross-browser testing
+                using Jest, Supertest, Vitest and Playwright.
               </p>
               <Link to="/projects/healthcare-booking-system">
-                See a project example <FaArrowRight aria-hidden="true" />
+                See a project example
+                <FaArrowRight aria-hidden="true" />
               </Link>
             </div>
           </article>
+
           <article className="about-personal-fact">
             <FaBriefcase aria-hidden="true" />
             <div>
               <h3>4 years in programme planning</h3>
-              <p>Healthcare delivery support across 16 provinces in Vietnam.</p>
+              <p>
+                Healthcare programme support across
+                16 provinces in Vietnam.
+              </p>
             </div>
           </article>
         </aside>

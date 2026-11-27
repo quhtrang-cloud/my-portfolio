@@ -42,11 +42,14 @@ const projects = [
     title: 'Rowmora',
     type: 'Front-End Web Application',
     context: 'Personal Project',
-    role: 'I designed and built the React and TypeScript application, from CSV/Excel import and column mapping to record comparison, issue review and downloadable results.',
-    quality: 'I added checks for missing and duplicate matching keys, side-by-side field differences and Excel/CSV exports. The interface includes keyboard-operable controls and visible focus indicators.',
-    qualityLabel: 'Data validation and accessibility',
-    description: 'A responsive spreadsheet comparison tool that helps users match records, spot differences and investigate data that needs a closer look.',
-    technologies: ['React', 'TypeScript', 'CSS Modules', 'PapaParse', 'Excel / CSV'],
+    role:
+      'I designed and developed a React and TypeScript app for comparing CSV and Excel datasets, including worksheet selection, column mapping, record matching, difference highlighting and downloadable reports.',
+    quality:
+      'I implemented validation for missing and duplicate matching keys, separated ambiguous records for manual review, and wrote 18 Vitest unit tests for comparison and difference-highlighting logic. I also added visible keyboard focus indicators and reduced-motion support.',
+    qualityLabel: 'Testing, validation and accessibility',
+    description:
+      'A responsive spreadsheet comparison tool that identifies added, removed, changed and unchanged records, highlights field-level differences and exports results for review.',
+    technologies: ['React', 'TypeScript', 'CSS Modules', 'PapaParse', 'ExcelJS', 'Vitest'],
     image: rowmoraImage,
     imageAlt: 'Rowmora showing column mapping, comparison summaries, records needing review and export options',
     liveUrl: 'https://rowmora-csv-compare.vercel.app/',
