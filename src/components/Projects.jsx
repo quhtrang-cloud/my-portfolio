@@ -18,7 +18,43 @@ import rowmoraImage from '../assets/projects/rowmora.png'
 const projects = [
   {
     number: '01',
+    title: 'Rowmora',
+    period: 'Nov 2026 - Present',
+    type: 'Front-End Web Application',
+    context: 'Independent Project',
+    role:
+      'I implemented key-based record matching, configurable column mapping, field-level comparisons, and CSV/Excel exports. I also developed a review workflow with statuses and notes, alongside browser-based persistence using IndexedDB and localStorage to restore previous comparisons.',
+    quality:
+      'I developed validation for missing and duplicate matching keys, preventing ambiguous records from being matched automatically. I wrote 29 Vitest unit tests covering comparison logic, edge cases, difference highlighting and export data preparation, and implemented keyboard focus indicators and reduced-motion support.',
+    qualityLabel: 'Testing, validation and accessibility',
+    description:
+      'A React and TypeScript application for comparing CSV and Excel datasets, identifying record-level discrepancies, and supporting structured data review.',
+    technologies: ['React', 'TypeScript', 'CSS Modules', 'PapaParse', 'ExcelJS', 'Vitest', 'IndexedDB'],
+    image: rowmoraImage,
+    imageAlt: 'Rowmora showing column mapping, comparison summaries, records needing review and export options',
+    liveUrl: 'https://rowmora-csv-compare.vercel.app/',
+    sourceUrl: 'https://github.com/quhtrang-cloud/rowmora-data-reconciliation',
+  },
+  {
+    number: '02',
+    title: 'IP Address Tracker',
+    period: 'Oct - Nov 2026',
+    type: 'Front-End Web Application',
+    context: 'Personal Project',
+    role: 'I built the React and TypeScript interface, integrated Leaflet maps and a server-side geolocation lookup, and implemented recent searches, theme persistence and request cancellation.',
+    quality: 'I added 12 Playwright scenarios across Chromium, Firefox and WebKit covering lookups, validation, error feedback, saved history and request cancellation. API responses are mocked; GitHub Actions runs the checks and tests.',
+    qualityLabel: 'Testing and workflow',
+    description: 'A responsive IP address and domain lookup app showing approximate geolocation and network details on an interactive map, with recent searches and a public IP lookup option.',
+    technologies: ['React', 'TypeScript', 'Leaflet', 'Vercel Functions', 'Playwright', 'GitHub Actions'],
+    image: ipTrackerImage,
+    imageAlt: 'IP Address Tracker showing search results and an interactive location map',
+    liveUrl: 'https://ip-address-trac-lovat.vercel.app/',
+    sourceUrl: 'https://github.com/quhtrang-cloud/ip-address-tracker',
+  },
+  {
+    number: '03',
     title: 'Healthcare Booking System',
+    period: 'May - Sep 2025',
     type: 'Full-Stack Web Application',
     context: 'Individual Project',
     role: 'I researched requirements, mapped user journeys, designed the interface, and developed the application and database.',
@@ -38,62 +74,9 @@ const projects = [
     path: '/projects/healthcare-booking-system',
   },
   {
-    number: '02',
-    title: 'Rowmora',
-    type: 'Front-End Web Application',
-    context: 'Personal Project',
-    role:
-      'I designed and developed a React and TypeScript app for comparing CSV and Excel datasets, including worksheet selection, column mapping, record matching, difference highlighting and downloadable reports.',
-    quality:
-      'I implemented validation for missing and duplicate matching keys, separated ambiguous records for manual review, and wrote 18 Vitest unit tests for comparison and difference-highlighting logic. I also added visible keyboard focus indicators and reduced-motion support.',
-    qualityLabel: 'Testing, validation and accessibility',
-    description:
-      'A responsive spreadsheet comparison tool that identifies added, removed, changed and unchanged records, highlights field-level differences and exports results for review.',
-    technologies: ['React', 'TypeScript', 'CSS Modules', 'PapaParse', 'ExcelJS', 'Vitest'],
-    image: rowmoraImage,
-    imageAlt: 'Rowmora showing column mapping, comparison summaries, records needing review and export options',
-    liveUrl: 'https://rowmora-csv-compare.vercel.app/',
-    sourceUrl: 'https://github.com/quhtrang-cloud/rowmora-data-reconciliation',
-  },
-  {
-    number: '03',
-    title: 'IP Address Tracker',
-    type: 'Front-End Web Application',
-    context: 'Personal Project',
-    role: 'I built the React and TypeScript interface, integrated Leaflet maps and a server-side geolocation lookup, and implemented recent searches, theme persistence and request cancellation.',
-    quality: 'I added 12 Playwright scenarios across Chromium, Firefox and WebKit covering lookups, validation, error feedback, saved history and request cancellation. API responses are mocked; GitHub Actions runs the checks and tests.',
-    qualityLabel: 'Testing and workflow',
-    description: 'A responsive IP address and domain lookup app showing approximate geolocation and network details on an interactive map, with recent searches and a public IP lookup option.',
-    technologies: ['React', 'TypeScript', 'Leaflet', 'Vercel Functions', 'Playwright', 'GitHub Actions'],
-    image: ipTrackerImage,
-    imageAlt: 'IP Address Tracker showing search results and an interactive location map',
-    liveUrl: 'https://ip-address-trac-lovat.vercel.app/',
-    sourceUrl: 'https://github.com/quhtrang-cloud/ip-address-tracker',
-  },
-  {
     number: '04',
-    title: 'Pompey Furniture Company',
-    type: 'Full-Stack Web Application',
-    context: 'Team Project',
-    role: 'I coordinated project tasks, designed the database, wrote SQL reports and helped integrate application workflows.',
-    quality:
-      'I validated SQL queries and HTML/CSS, then independently strengthened access controls and payment data validation.',
-    qualityLabel: 'Validation and security',
-    description:
-      'Our team built this prototype to manage customer orders, showroom stock, returns and delivery information, with role-based workflows for staff.',
-    technologies: [
-      'JavaScript',
-      'Node.js',
-      'Express.js',
-      'PostgreSQL',
-    ],
-    image: pompeyImage,
-    imageAlt: 'Preview of the Pompey Furniture Company website',
-    path: '/projects/furniture-retail-management-system',
-  },
-  {
-    number: '05',
     title: 'React Developer Portfolio',
+    period: 'Jul - Sep 2026',
     type: 'Front-End Web Application',
     context: 'Personal Project',
     role: 'I designed and built responsive React interfaces with reusable components, client-side routing and light/dark themes, then deployed the site to Vercel.',
@@ -117,8 +100,31 @@ const projects = [
     sourceUrl: 'https://github.com/quhtrang-cloud/my-portfolio',
   },
   {
+    number: '05',
+    title: 'Pompey Furniture Company',
+    period: 'Mar - May 2025',
+    type: 'Full-Stack Web Application',
+    context: 'Team Project',
+    role: 'I coordinated project tasks, designed the database, wrote SQL reports and helped integrate application workflows.',
+    quality:
+      'I validated SQL queries and HTML/CSS, then independently strengthened access controls and payment data validation.',
+    qualityLabel: 'Validation and security',
+    description:
+      'Our team built this prototype to manage customer orders, showroom stock, returns and delivery information, with role-based workflows for staff.',
+    technologies: [
+      'JavaScript',
+      'Node.js',
+      'Express.js',
+      'PostgreSQL',
+    ],
+    image: pompeyImage,
+    imageAlt: 'Preview of the Pompey Furniture Company website',
+    path: '/projects/furniture-retail-management-system',
+  },
+  {
     number: '06',
     title: 'Hampshire Festival App',
+    period: 'Nov 2024 - Jan 2025',
     type: 'UX/UI Design',
     context: 'Team Project',
     role: 'I contributed to user analysis and task modelling, then independently created the high-fidelity prototype in Figma.',
@@ -140,8 +146,8 @@ const projects = [
 ]
 
 // Featured side previews on the opening slide. Navigation stays sequential.
-const featuredLeftIndex = 1 // Rowmora
-const featuredRightIndex = 2 // IP Address Tracker
+const featuredLeftIndex = 1 // IP Address Tracker
+const featuredRightIndex = 2 // Healthcare Booking System
 
 function ProjectPreview({ project }) {
   const content = (
@@ -411,7 +417,10 @@ function Projects() {
                 {activeProject.context}
               </p>
 
-              <h3>{activeProject.title}</h3>
+              <div className="work-project-title-row">
+                <h3>{activeProject.title}</h3>
+                <span className="work-project-period">{activeProject.period}</span>
+              </div>
 
               <p className="work-project-description">
                 {activeProject.description}
