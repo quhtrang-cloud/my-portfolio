@@ -23,13 +23,13 @@ const projects = [
     type: 'Front-End Web Application',
     context: 'Independent Project',
     role:
-      'I implemented key-based record matching, configurable column mapping, field-level comparisons, and CSV/Excel exports. I also developed a review workflow with statuses and notes, alongside browser-based persistence using IndexedDB and localStorage to restore previous comparisons.',
+      'I implemented key-based record matching, configurable column mapping and field-level comparisons, including support for different matching-key names across datasets. I also built CSV/Excel exports, review tracking with statuses and notes, and workspace persistence using IndexedDB and localStorage.',
     quality:
-      'I developed validation for missing and duplicate matching keys, preventing ambiguous records from being matched automatically. I wrote 29 Vitest unit tests covering comparison logic, edge cases, difference highlighting and export data preparation, and implemented keyboard focus indicators and reduced-motion support.',
+      'I implemented validation for missing or duplicate matching keys, flagging ambiguous records for review. I developed 29 Vitest unit tests and 17 Playwright E2E scenarios, with 51 successful executions across Chromium, Firefox and WebKit. I also added keyboard focus indicators and reduced-motion support.',
     qualityLabel: 'Testing, validation and accessibility',
     description:
-      'A React and TypeScript application for comparing CSV and Excel datasets, identifying record-level discrepancies, and supporting structured data review.',
-    technologies: ['React', 'TypeScript', 'CSS Modules', 'PapaParse', 'ExcelJS', 'Vitest', 'IndexedDB'],
+      'A React and TypeScript application for CSV and Excel data reconciliation, featuring configurable record matching, discrepancy detection and structured review workflows.',
+    technologies: ['React', 'TypeScript', 'CSS Modules', 'PapaParse', 'ExcelJS', 'Vitest', 'Playwright', 'IndexedDB'],
     image: rowmoraImage,
     imageAlt: 'Rowmora showing column mapping, comparison summaries, records needing review and export options',
     liveUrl: 'https://rowmora-csv-compare.vercel.app/',

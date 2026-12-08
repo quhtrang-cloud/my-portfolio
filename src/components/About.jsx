@@ -1,5 +1,3 @@
-
-import { Link } from 'react-router-dom'
 import {
   FaArrowRight,
   FaBriefcase,
@@ -31,24 +29,20 @@ function About() {
 
           <p>
             My work spans front-end development, full-stack
-            applications and software testing. Before focusing
-            on web development, I spent four years in healthcare
-            programme planning, where I developed a practical
-            approach to problem-solving, attention to detail
-            and working with different stakeholders. Those
-            experiences continue to shape how I approach
-            software development today.
+            applications and software testing. My professional
+            background includes four years in healthcare programme
+            planning, alongside earlier experience in web design
+            and WordPress. These roles strengthened my analytical
+            thinking, attention to detail and ability to work with
+            different stakeholders, all of which continue to shape
+            my approach to software development.
           </p>
 
           <p className="about-personal-note">
-            Away from my laptop, I enjoy exploring new places
-            and discovering the history behind them.
+            Away from my laptop, I'm usually out exploring somewhere
+            new, having a little mooch around and learning the
+            stories behind places.
           </p>
-
-          <a className="about-personal-cta" href="#projects">
-            Explore my projects
-            <FaArrowRight aria-hidden="true" />
-          </a>
         </div>
 
         <aside
@@ -73,10 +67,10 @@ function About() {
                 Functional, API and cross-browser testing
                 using Jest, Supertest, Vitest and Playwright.
               </p>
-              <Link to="/projects/healthcare-booking-system">
-                See a project example
+              <a href="#projects">
+                Explore my testing work
                 <FaArrowRight aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </article>
 
@@ -85,8 +79,8 @@ function About() {
             <div>
               <h3>4 years in programme planning</h3>
               <p>
-                Healthcare programme support across
-                16 provinces in Vietnam.
+                Programme coordination, reporting and stakeholder
+                collaboration across 16 provinces in Vietnam.
               </p>
             </div>
           </article>
